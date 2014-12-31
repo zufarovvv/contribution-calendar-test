@@ -1,19 +1,13 @@
-# Synthetic GitHub Contribution Calendar test
+# Календарь тестовых коммитов
 
-The entire history of this repository is synthetic. Simulated author and
-committer timestamps cover 2014-01-01 through 2026-12-29 UTC, including
-dates before account registration. These records are test data only.
-They do not document development, employment or account age.
+**3 750 синтетических коммитов** за 2014–2014 годы. Все даты смоделированы в UTC, включая даты до регистрации аккаунта. Это тестовые данные для проверки календаря GitHub.
 
-The baseline is 1,782 synthetic samples in 2026. The extension adds fixtures
-for 2014–2025 and 1,515 further samples in 2026. GitHub independently assigns
-calendar shades and may combine these with unrelated activity.
+[2014](#2014)
 
-## Reproducing the test
+Единая шкала показывает число тестовых коммитов за день. GitHub самостоятельно рассчитывает оттенки и список лет в профиле.
 
-Run `python3 extend.py --dry-run` from a full checkout to see the plan.
-The original `generate.py` is only for the 2026 baseline.
-For local tests use an isolated bare clone at the exact baseline revision
-listed in extend.py. Run `python3 /path/to/extend.py --pilot` there for
-five samples or `--build` on a fresh baseline clone for the entire plan.
-Neither command uploads anything. Trying again on a populated branch stops.
+## 2014
+
+![Синтетические данные за 2014 год](calendars/2014.svg)
+
+[Открыть 2014 год в профиле](https://github.com/zufarovvv?tab=overview&from=2014-01-01&to=2014-12-31)
