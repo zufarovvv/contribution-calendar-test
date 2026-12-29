@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Synthetic calendar · zufarovvv",
+  "version": "1.0.0",
+  "description": "A labelled 2014–2026 test calendar for the zufarovvv profile. Local snapshot only.",
+  "content_scripts": [{
+    "matches": ["https://github.com/zufarovvv", "https://github.com/zufarovvv?*", "https://github.com/zufarovvv/", "https://github.com/zufarovvv/?*"],
+    "js": ["data.js","panel.js"],
+    "run_at": "document_idle"
+  }]
+}
